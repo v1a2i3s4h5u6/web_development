@@ -1,0 +1,130 @@
+<html>
+    <head>
+        <title> Practical 1</title>
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <script>
+            function validate()
+            {
+                debugger;
+                let fullname=document.getElementById("fullname").value;
+                if(fullname  ==="")
+                {
+                    // alert("Please enter your full name");
+                    document.getElementById("error-fullname").style.display="block";
+                    document.getElementById("fullname").focus();
+                    return false;
+                    //Prevent form submission
+                }
+                else{
+                    document.getElementById("error-fullname").style.display="none"; 
+                }
+            let email=document.getElementById("email").value;
+            if(email === "")
+                {
+                    // alert("Please enter your email");
+                    document.getElementById(error-email).style.display="block";
+                    document.getElementById("email").focus();
+                    return false;
+                // Prevent form submission
+                }
+                else{
+                    document.getElementById("error-email").style.display="block";
+                }
+                let password=document.getElementById("password").value;
+                if(password==="")
+                {
+                    //alert("please enter your pasword");
+                    document.getElementById("error-password").style.display="block";
+                    document.getElementById("password").focus();
+                    return false;
+                }
+                else{
+                    document.getElementById("error-password").style.display="block";
+                }
+                let mobileno=document.getElementById("mobileno").value;
+                if(mobileno ==="")
+                {
+                    //alert("please enter your mobile number");
+                    document.getElementById("error-mobileno").style.display="block";
+                    document.getElementById("mobileno").focus();
+                    return false;
+                }
+                else{
+                    document.getElementById("error-mobileno").style.display="block";
+                }
+                let dob=document.getElementById("dob").value;
+                if(dob ==="")
+                {
+                    //alert("please enter your date of birth");
+                    document.getElementById("error-dob").style.display="block";
+                    document.getElementById("dob").focus();
+                    return false;
+                }
+                let gender=document.getElementsByName("gender");
+                let gen1=gender[0].checked;
+                letgen2=gender[1].checked;
+                if(gen1 ==false && gen2 ==false)
+                {
+                    //alert("please enter your gender");
+                    document.getElementById("error-gender").style.display="block";
+                    document.getElementById("gender");
+                    gender[0].focus();
+                    return false;
+                }
+                let qualification=document.getElementById("qualification").value;
+                if(qualification ==="")
+                {
+                    //alert("please enter your qualification");
+                    document.getElementById("error-qualification").style.display="block";
+                    document.getElementById("qualification").focus();
+                    return false;
+                }
+                
+                
+            }
+        </script>
+    </head>
+    <body>
+        <form name="f1" method="post" action="#" enctype="multipart/form-data">
+            <label>Full Name:</label>
+        <input type="text" name="FullName" id="fullname" class="fullname" name-atlr="full-name" value="" placeholder="please enter full-name">
+    <br>
+    <span id="error-fullname" style="color:red;display:none;">please enter your full name</span>
+<br>
+<label>Email:</label>
+<input type="email" name="Email" id="email" class="email" name-atlr="email" value="" placeholder="please enter email">
+<br>
+<span id="error-email" style="color:royalblue;display:none;">please enter your email</span>
+<br>
+<label>password:</label>
+<input type="password" name="password" id="password" class="password" name-altr="password" value="" placeholder="please enter password">
+<br>
+<span id="error-password" style="color:hotpink;display:none;">please enter your password</span>
+<br>
+<label>mobileno:</label>
+<input type="text" name="mobile no" id="mobileno" class="mobileno" name-altr="mobileno" value="" placeholder="please enter mobile no">
+<br>
+<span id="error-mobileno" style="color:brown;display:none;">please enter your mobile no</span>
+<br>
+<label>Date of Birth:</label>
+<input type="date" name="date of birth" id="dob" class="dob" name-altr="date of birth">
+<br>
+<span id="error-dob" style="color:aqua;display:none;">please enter your date of birth</span>
+<br>
+<label>gender:</label>
+<input type="radio" name="gender" value="M">Male</label>
+<input type="radio" name="gender" value="F">Female</label>
+<br>
+<span id="error-gender" style="color:chartreuse;display:none;">please enter your gender</span>
+<br>
+<label>qualification:</label>
+<input type="text" name="qualification" id="qualification" class="qualification" name-altr="qualification" value="" placeholder="please enter qualification">
+<br>
+<span id="error-qualification" style="color:blue;display:none;">please enter your qualification</span>
+<br>
+<input type="submit" value="SUBMIT" onclick="return validate()">
+<input type="reset" name="reset" value="RESET">
+
+        </form>
+    </body>
+</html>

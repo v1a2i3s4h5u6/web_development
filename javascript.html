@@ -1,0 +1,55 @@
+<html>
+    <head>
+        <title>JavaScript</title>
+        <script>
+            let a=10;
+            console.log(a);
+            let str1="Hello";
+            let str2="World";
+            let greeting=str1+"" +str2;
+            document.write(greeting);
+            function add(x,y)
+            {
+                return x+y;
+            }
+            let result=add(5,3);
+            document.write(result);
+            console.log(result);
+            let arr=[1,2,3,4,5];
+            arr.push(6);
+            arr.reverse();
+            document.write("<b>");
+                document.write(arr.length);
+                document.write("<br>");
+                document.write(arr.join(","));
+                document.write("<br>");
+                for(let i=0;i<=5;i++)
+            {
+                document.write(i+" ");
+            }
+            document.write("<br>");
+            for(let i=0;i<arr.length;i++)
+            {
+                document.write(arr[i]+" ");
+            }
+            var person={
+                name:"John",
+                age:30,
+                city:"New York"
+            };
+            document.write("<br>");
+            document.write(person.name + " is " + person.age+ " years old and lives in" + person.city + " ");
+
+
+        </script>
+    </head>
+<body>
+    <div id="output"></div>
+</body>
+    
+</html>
+<script>
+    let HTMLstr="<h1>Welcome to JavaScript!</h1>"
+    document.getElementById("output").innerHTML=HTMLstr;
+    document.getElementById("output").innerText=str;
+</script>

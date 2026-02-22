@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+        <title>My Web Page</title>
+         <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <style>
+            *{
+                margin: 0;
+                box-sizing: border-box;
+            }
+            #main{
+                display:grid;
+                grid-template-rows:auto auto 1fr auto;
+                min-height:100vh;
+            }
+            #header{
+                display:flex;
+                justify-content: space-between;
+                padding:15px;
+                background:#ddd;
+            }
+            .logo img{
+                width:100px;
+                height:100px;
+            }
+            #banner img{
+                width:100%;
+                min-height:50vh;
+            }
+            #middle{
+                display:grid;
+                grid-template-columns:1fr 1fr;
+                gap:10px;
+                padding:15px;
+            }
+        
+            .img,.desc{
+                background: #eee;
+                min-height:200px;
+            }
+            #footer{
+                text-align: center;
+                padding:10px;
+                background: #ddd;
+            }
+
+            @media (max-width: 768px){
+            #middle{
+                grid-template-columns:1fr;
+            }
+            #header{
+                flex-direction: column;
+                gap:10px;
+            }
+        }
+        
+        </style>
+    </head>
+    <body>
+<div id="main">
+    <div id="header">
+        <div class="logo">
+        <img src="eventlogo.jpg" alt="eventlogo image">
+         </div>
+        <div class="nav">
+            <a href="index.html">Home</a>
+           <a href="about.html">About</a>
+           <a href="services.html">Services</a>
+           <a href="contact.html">Contact</a>
+</div>
+    </div>
+<div id="banner">
+    <img src="Eventbanner.jpg" alt="Eventbanner image"></div>
+
+<div id="middle">
+    <div class="img">
+        <img src="priyanka wedding.jpg" alt="priyanka wedding image">
+    </div>
+    
+    
+    <div class="desc">Description
+        <h2>priyanka wedding</h2>
+        <p>this is a description of the priyanka wedding event.
+            event was held in a grand value and was attended by many celebrities and diagnitaries.</p>
+            <p>the event was a great success and was widely covered in the media.</p>
+        </p>
+    </div>
+        
+
+</div>
+<div id="footer">
+    copyright & copy;2026 My Web Page
+</div>
+</div>       
+    </body>
+</html>
